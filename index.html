@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Todo Application</h1>
+    
+    <form id="todo-form">
+      <input type="text" id="title" placeholder="Todo Title" />
+      <input type="text" id="description" placeholder="Description" />
+      <button type="submit" class="create-btn">Create Todo</button>
+      <p class="error-message">Please enter todo title</p>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>TodoList 1</td>
+          <td>This is first todo</td>
+          <td><button class="status completed">Completed</button></td>
+          <td>
+            <button class="edit">Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>TodoList 2</td>
+          <td>This is second todo</td>
+          <td><button class="status completed">Completed</button></td>
+          <td>
+            <button class="edit">Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>TodoList 3</td>
+          <td>This is third todo</td>
+          <td><button class="status completed">Completed</button></td>
+          <td>
+            <button class="edit">Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
